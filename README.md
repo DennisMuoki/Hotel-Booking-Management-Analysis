@@ -82,10 +82,7 @@ The project communicates results through Python visualisations and the preserved
 - Histograms for lead-time and length-of-stay distributions.
 - Bar charts for market segments, distribution channels, and estimated revenue.
 
-The charts use Matplotlib and Seaborn with titles, labelled axes, and data labels where useful. Selected article screenshots are shown below; the complete screenshot set is in [`Images/`](Images/).
-
-![Hotel booking analysis screenshot](Images/01-hotel-analysis.png)
-
+The charts use Matplotlib and Seaborn with titles, labelled axes, and data labels where useful.
 ![Hotel booking analysis chart](Images/16-hotel-analysis.png)
 
 ![Hotel booking analysis visualization](Images/22-hotel-analysis.png)
