@@ -73,10 +73,6 @@ The analysis followed a documented quality and preparation workflow:
 | Which hotel has higher estimated revenue? | City Hotel: approximately 12.15 million; Resort Hotel: approximately 10.82 million |
 | How do special requests vary? | Contract 0.84; Transient 0.73; Group 0.65; Transient-Party 0.46 requests per booking |
 
-## Pivot Tables
-
-The original project is Python-based rather than an Excel PivotTable model. To support portfolio review without inventing a second analysis, the [Excel companion](Hotel_Booking_Management_Analysis.xlsx) documents the published workflow, measures, results, visualization inventory, recommendations, and limitations across separate sheets. It is explicitly **documentation-only**; the preserved notebook and CSV files remain the row-level analytical assets.
-
 ## Dashboard
 
 The project communicates results through Python visualisations and the preserved presentation report rather than a Power BI dashboard. The article documents:
@@ -132,7 +128,7 @@ This project demonstrates a complete Python analytics workflow: inspect the raw 
 
 ## Scope and Limitations
 
-The results above are limited to the published article and preserved project materials. The article notes that the dataset has no unique booking identifier for independent duplicate validation, estimated revenue is a proxy rather than actual financial revenue, and unusual ADR values were identified but not fully adjusted in the documented workflow.
+The dataset has no unique booking identifier for independent duplicate validation, estimated revenue is a proxy rather than actual financial revenue, and unusual ADR values were identified but not fully adjusted in the documented workflow.
 
 ## Attribution
 
