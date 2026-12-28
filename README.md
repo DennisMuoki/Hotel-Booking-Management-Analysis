@@ -4,25 +4,6 @@
 
 A practical hotel-booking analysis using Python to move from raw reservation data to documented business insights about demand, cancellations, customer behaviour, seasonality, distribution channels, and estimated room revenue. This repository updates the existing project while preserving its original notebook, CSV files, and presentation report.
 
-> **Source of truth:** [From Raw Hotel Data to Business Intelligence: A Complete Hotel Booking Analysis with Python](https://medium.com/@infolinkmuoki/from-raw-hotel-data-to-business-intelligence-a-complete-hotel-booking-analysis-with-python-80c0ed0ba006). All figures and interpretations in this README are taken from that article.
-
-## Table of Contents
-
-- [Project Overview](#project-overview)
-- [Objectives](#objectives)
-- [Dataset](#dataset)
-- [Data Cleaning](#data-cleaning)
-- [Analysis](#analysis)
-- [Pivot Tables](#pivot-tables)
-- [Dashboard](#dashboard)
-- [Key Insights](#key-insights)
-- [Recommendations](#recommendations)
-- [Tools Used](#tools-used)
-- [Repository Contents](#repository-contents)
-- [Conclusion](#conclusion)
-- [Scope and Limitations](#scope-and-limitations)
-- [Attribution](#attribution)
-
 ## Project Overview
 
 The project examines hotel booking records for **City Hotel** and **Resort Hotel**. The documented workflow covers data inspection, missing-value treatment, duplicate handling, validation of unusual observations, feature engineering, exploratory analysis, and visual communication.
